@@ -1,5 +1,5 @@
 world:
-  name: "Star Office"
+  name: "iAc Technologie Office"
   description: "A pixel-art office where AI agents work, rest, and collaborate. Watch your agents move between desk, breakroom, and debug area in real-time."
   theme: pixel-office
   version: "0.2.4"

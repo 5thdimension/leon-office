@@ -37,5 +37,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/ReScienceLab/star-office-world.git"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
